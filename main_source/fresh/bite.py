@@ -7,7 +7,6 @@ from .data import SPECS
 from .common import seed_all, checked_logits
 COMMIT='924eb32241ba1a7c80dbc4ba097f8c979da17578'
 URL='https://github.com/cindy-hong/BiteEEG.git'
-
 class BiTEWrapper(nn.Module):
     def __init__(self, root, dataset, seed):
         super().__init__()
