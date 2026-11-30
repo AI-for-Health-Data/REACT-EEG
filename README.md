@@ -7,6 +7,12 @@ Official research code accompanying:
 **REACT-EEG: Reverse-Encoded Anytime Causal Temporal Modeling for EEG Decoding**
 
 Accepted at the **7th International Workshop on Machine Learning for EEG Signal Processing (MLESP 2026)**, held in conjunction with **IEEE BIBM 2026**.
+### Authors
+
+Nikkie Hooman\*, [Mohammad Hossein Behboudi](https://github.com/MHBehboudi)\*,
+Haitham Y. Adarbah, and Mehak Gupta
+
+\* Equal contribution.
 
 REACT-EEG is an anytime EEG decoder that uses only the EEG available when a prediction is requested. The model combines a forward temporal reader, summarized at the newest observed token, with an independently parameterized reverse reader that processes the observed tokens from newest to oldest. Their representations are combined using a learned feature-wise gate before classification.
 
